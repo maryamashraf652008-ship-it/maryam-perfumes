@@ -1,0 +1,36 @@
+.grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  padding: 20px;
+}
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  padding: 40px 20px;
+  flex-wrap: wrap;
+}
+
+.hero img {
+  width: 300px;
+  height: 380px;
+  object-fit: cover;
+  border-radius: 16px;
+  border: 2px solid #c9a24d;
+}
+
+.text {
+  max-width: 400px;
+}
+
+.text h1 {
+  color: #2a2226;
+}
+
+.text p {
+  color: #2a2226;
+  line-height: 1.6;
+}
